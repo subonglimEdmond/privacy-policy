@@ -1,7 +1,7 @@
 
 # Privacy Policy for Edmond AI Lab Games
 
-**Last Updated: 2026. 06. 06.**
+**Last Updated: 2026. 06. 06.** 
 
 Edmond AI Lab ("we," "us," or "our") operates mobile applications for iOS and Android (the "Service"). This page informs you of our policies regarding the collection, use, and disclosure of personal data when you use our Service.
 
